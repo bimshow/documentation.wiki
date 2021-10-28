@@ -34,7 +34,7 @@ Let a user to share / show an architectural project through the cloud
  <summary>❓ help for each object / interaction</summary>
 </details>
 
-## Project List Features
+## Project List Interface
 
 <details>
  <summary>list by type</summary>
@@ -96,6 +96,7 @@ Let a user to share / show an architectural project through the cloud
 
 ## Loaded Project Features
 
+### Tools
 <details>
  <summary> ❓ Toolbar</summary>
 
@@ -201,4 +202,95 @@ Let a user to share / show an architectural project through the cloud
   * select photo to load it
   * replace photo by the current config / location
   
+</details>
+
+### Modes (display toolbars and/or features)
+
+<details>
+ <summary> default</summary>
+
+ * display navigation bar
+ * display toolbars
+
+</details>
+
+<details>
+ <summary> presentation</summary>
+
+ * display 'Edit view'
+
+</details>
+
+<details>
+ <summary> Editor</summary>
+
+ * display Editor bar
+
+</details>
+
+
+<details>
+ <summary> Project List</summary>
+
+ * display project list features
+
+</details>
+
+### interfaces
+
+<details>
+ <summary> Edit view</summary>
+
+ * create view
+  * name
+ * edit
+  * set as default view
+  * color header
+  * set style
+   * style1 (all buttons visible)
+   * single title (carousel)
+  * add button
+   * from image
+   * from note
+   * manually
+   * edit
+    * title
+    * tooltiptext
+    * color text
+    * color background
+    * onclick action
+     * load photo
+     * do nothing
+     * load note
+     * select object
+      * GUID
+     * download
+      * url
+     * toggle view gallery
+     * Download IFC
+     * Download DAE
+   * create child button
+  * modify button order
+
+</details>
+
+<details>
+ <summary> Selected object details</summary>
+
+ * layer
+ * texture
+ * material
+ * associated notes
+
+</details>
+
+<details>
+ <summary> Gallery</summary>
+
+ * list photo
+ * select photo
+  * move user to the spot with associated config 
+  * refresh photo
+  * details
+
 </details>
