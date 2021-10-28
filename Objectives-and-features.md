@@ -1,7 +1,7 @@
 
 # Objective
 
-Let a user to share / show an architectural project through the cloud
+Let a user share / show an architectural project through the cloud
 
 # Features and status 
 
