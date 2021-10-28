@@ -10,14 +10,29 @@ Let a user to share / show an architectural project through the cloud
 🚧 in progress
 🐞 implemented but bug
 💡 idea for future
+❓ status unknown
 
 ## General
 
-* FR/EN translation
-* choose language
-* cookies
-* personal menu
-* help for each object / interaction
+<details>
+ <summary>🚧 FR/EN translation</summary>
+</details>
+<details>
+ <summary>✔️ choose language</summary>
+</details>
+<details>
+ <summary>❓ cookies</summary>
+</details>
+<details>
+ <summary>✔️ personal menu</summary>
+ 
+ * link to account app
+ * link to project list
+ * logout, redirecting to login
+</details>
+<details>
+ <summary>❓ help for each object / interaction</summary>
+</details>
 
 ## Project List Interface
 
