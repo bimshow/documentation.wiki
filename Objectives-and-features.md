@@ -21,22 +21,50 @@ Let a user to share / show an architectural project through the cloud
 
 ## Project List Interface
 
-* list by type
+<details>
+ <summary>list by type</summary>
+
   * owned
   * public
   * shared with me
-* launch project loading
-* create project
+</details>
+
+<details>
+ <summary>launch project loading</summary>
+
+</details>
+
+<details>
+ <summary>create project</summary>
+
   * name
   * file type
    * ifc
    * collada (experimental)
   * upload local file
-* delete project
-* update file project
-* share project
+</details>
+
+<details>
+ <summary>delete project</summary>
+
+</details>
+
+<details>
+ <summary>update file project</summary>
+
+</details>
+
+<details>
+ <summary>share project</summary>
+
   * by URL
   * user ID
   * public (everyone can see it from outside)
-* display project details
+
+</details>
+
+<details>
+ <summary>display project details</summary>
+
+</details>
 
