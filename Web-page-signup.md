@@ -13,16 +13,16 @@ User can create a new Bimshow account
 
 ## General
 
-* ✔️ FR/EN languages
-* ✔️ link to website
+### ✔️ FR/EN languages
+### ✔️ link to website
 
 ## Details to create account
 
-* ✔️ email
-* ✔️ password
+### ✔️ email
+### ✔️ password
   * with confirmation
   * display / hide
-* ✔️ first name
-* ✔️ last name
-* ✔️ Organization
-* ✔️ help about field content
+### ✔️ first name
+### ✔️ last name
+### ✔️ Organization
+### ✔️ help about field content
