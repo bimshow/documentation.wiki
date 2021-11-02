@@ -13,7 +13,7 @@ User can log in using different mtehod : bimshow account / google account
 
 ## General
 
-* 🐞 FR/EN languages
+* ✔️ FR/EN languages
 * ✔️ link to website
 
 ## Bimshow account
