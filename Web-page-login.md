@@ -13,18 +13,17 @@ User can log in using different mtehod : bimshow account / google account
 
 ## General
 
-* ✔️ FR/EN languages
-* ✔️ link to website
+### ✔️ FR/EN languages
+### ✔️ link to website
 
 ## Bimshow account
 
-* ✔️ mail
-* ✔️ password
+### ✔️ mail
+### ✔️ password
   * display / hide content
-* ✔️ ask to reset password
-* ✔️ link to create new account
+### ✔️ ask to reset password
+### ✔️ link to create new account
 
 ## Google account
 
-* ✔️ link to Google authentication system
-
+### ✔️ link to Google authentication system
