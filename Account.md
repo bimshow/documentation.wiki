@@ -13,22 +13,22 @@ User can manage his details, projects statistics and support tickets
 
 ## General
 
-* ✔️ FR/EN languages
-* ✔️ link to website
-* ✔️ personal menu
+### ✔️ FR/EN languages
+### ✔️ link to website
+### ✔️ personal menu
   * logout
-* link to [[Web-app | Web-app-objectives-and-features ]]
+### link to [[Web-app | Web-app-objectives-and-features ]]
 
 ## Interface Details
-* ✔️ reset password by email
-* ✔️ identity
+### ✔️ reset password by email
+### ✔️ identity
   * User ID (readonly)
   * email (readonly)
   * avatar picture
   * last name
   * first name
   * organization
-* ✔️ address
+### ✔️ address
   * number
   * street
   * additional
@@ -39,7 +39,7 @@ User can manage his details, projects statistics and support tickets
 
 ## Interface Projects
 
-* ✔️ list of owned projects
+### ✔️ list of owned projects
   * default view picture
   * project id
   * name
@@ -49,7 +49,7 @@ User can manage his details, projects statistics and support tickets
   * link to open it in web-app
   * link to delete it with confirmation
 
-* ❓ list of shared projects
+### ❓ list of shared projects
   * default view picture
   * project id
   * name
@@ -57,12 +57,12 @@ User can manage his details, projects statistics and support tickets
 
 ## Interface Tickets
 
-* ✔️ create new ticket
+### ✔️ create new ticket
   * select a type in a list
   * select project name in a list (optional)
   * enter a title
   * write a description
-* ✔️ list of open tickets
+### ✔️ list of open tickets
   * creation date
   * type
   * project name
@@ -80,7 +80,7 @@ User can manage his details, projects statistics and support tickets
       * date
       * user name
       * content
-* ✔️ list of closed tickets
+### ✔️ list of closed tickets
     
 
 
