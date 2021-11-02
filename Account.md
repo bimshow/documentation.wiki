@@ -39,4 +39,20 @@ User can manage his details, projects statistics and support tickets
 
 ## Interface Projects
 
+* ✔️ list of owned projects
+  * default view picture
+  * project id
+  * name
+  * privacy
+  * storage size
+  * shared with
+  * link to open it in web-app
+  * link to delete it with confirmation
+
+* ❓ list of shared projects
+  * default view picture
+  * project id
+  * name
+  * link to open it in web-app
+
 ## Interface Tickets
