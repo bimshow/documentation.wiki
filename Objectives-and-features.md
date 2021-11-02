@@ -33,6 +33,9 @@ Let a user share / show an architectural project through the cloud
 <details>
  <summary>❓ help for each object / interaction</summary>
 </details>
+<details>
+ <summary>✔️ log as guest for direct link to project</summary>
+</details>
 
 ## Project List Interface
 
