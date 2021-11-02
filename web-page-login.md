@@ -20,7 +20,7 @@ User can log in using different mtehod : bimshow account / google account
 
 * ✔️ mail
 * ✔️ password
- * display / hide content
+  * display / hide content
 * ✔️ ask to reset password
 * ✔️ link to create new account
 
