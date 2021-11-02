@@ -56,3 +56,32 @@ User can manage his details, projects statistics and support tickets
   * link to open it in web-app
 
 ## Interface Tickets
+
+* ✔️ create new ticket
+  * select a type in a list
+  * select project name in a list (optional)
+  * enter a title
+  * write a description
+* ✔️ list of open tickets
+  * creation date
+  * type
+  * project name
+  * title
+  * last event date
+  * status
+  * show history / add new event
+    * ticket id
+    * status
+    * project name
+    * title
+    * add event
+      * enter the content
+    * list of previous events
+      * date
+      * user name
+      * content
+* ✔️ list of closed tickets
+    
+
+
+
