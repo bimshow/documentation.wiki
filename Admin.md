@@ -13,31 +13,31 @@ Bimshow admin toolbox to manage user, monitoring, projects, tickets, textures
 
 ## General
 
-* link: https://admin.dev1.bimshow.io
-* ✔️ personal menu
+### link: https://admin.dev1.bimshow.io
+### ✔️ personal menu
   * logout
 
 ##  Overview Interface
-* visits statistics
+### ✔️  visits statistics
   * projects loaded by users
     * today
     * current month
     * current year
     * total
-* Top 5 projects
+### ✔️  Top 5 projects
   * name
   * number total of visits
 
 ## Users
 
-* list of users
+### ✔️  list of users
   * name
   * email
   * id
   * creation date
   * last login
   * number of projects
-* 🐞 ❓ select a user
+### 🐞 ❓ select a user
   * user's details
     * avatar picture
     * ID
@@ -63,8 +63,8 @@ Bimshow admin toolbox to manage user, monitoring, projects, tickets, textures
 
 ## Monitoring tools
 
-* access zabbix monitoring API
-* 🐞 list of last 20 alerts
+### ✔️ access zabbix monitoring API
+### 🐞 list of last 20 alerts
   * Action ID
   * Alert ID
   * Time
@@ -75,16 +75,16 @@ Bimshow admin toolbox to manage user, monitoring, projects, tickets, textures
 
 ### Logs
 
-* for each service get last logs
+### ✔️ for each service get last logs
   * enter the number of last characters you want
 
 ### API Doc
 
-* for each service get the associated API Doc
+### ✔️ for each service get the associated API Doc
 
 ## Textures
 
-* create new texture
+### ✔️ create new texture
   * name
   * metadatas
     * alpha
@@ -98,28 +98,29 @@ Bimshow admin toolbox to manage user, monitoring, projects, tickets, textures
    * add
    * delete
   * choose local texture file
-* list all categories
-* display textures for selected categories
+### ✔️ list all categories
+### ✔️ display textures for selected categories
   * delete texture
   * update picture
   * edit texture (see create new texture)
 
 ## Tickets
 
-* list all open tickets
+### ❓ list all open tickets
   * creation date
   * type
   * title
   * last event
   * status
-  * action details
+  * ❓ user ID
+  * ❓ action details
     * add event
     * set status
     * show event history
       * date
-      * user
-      * content
-* list tickets for a user
+      * ❓ user ID
+      * ❓ content
+### ✔️ list tickets for a user
   * open tickets
   * closed tickets
-* Search for a specific ticket id
+### ✔️ Search for a specific ticket id
