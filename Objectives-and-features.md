@@ -134,33 +134,34 @@ Let a user share / show an architectural project through the cloud
  <summary> ❓ Editor Bar (only in editor mode) </summary>
 
  * IFC tree
-  * search/filter
-  * display/hide element
-  * select object
+   * search/filter
+   * display/hide element
+   * select object
  * layers
-  * display/hide
- * zones
-  * search/filter
-  * display/hide
-  * color
- * notes
-  * create
-   * free
-   * attached to object
- * 2D images
-  * upload local image
-   * pdf
-   * jpg
-   * png
-  * details
-   * scale
-   * latitude
-   * longitude
    * display/hide
-   * opacity
-   * height/width link
-   * orientation : vertical/horizontal
-   * 💡 replace image
+ * zones
+   * search/filter
+   * display/hide
+   * color
+ * notes
+   * create
+     * free
+     * attached to object
+ * 2D images
+   * upload local image
+     * pdf
+     * jpg
+     * png
+  * details
+     * scale
+     * latitude 
+     * longitude
+     * display/hide
+     * opacity
+     * height/width link
+     * orientation : vertical/horizontal
+     * 💡 replace image
+     * [[account| account]]
  * labels
   * create from selected object details
   * list
