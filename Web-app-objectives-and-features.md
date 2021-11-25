@@ -292,6 +292,7 @@ Let a user share / show an architectural project through the cloud
  <summary> Gallery</summary>
 
  * list photo
+  * 🐞 no refresh for new photo with gallery open
  * select photo
   * move user to the spot with associated config 
   * refresh photo
